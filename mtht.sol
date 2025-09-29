@@ -1,14 +1,7 @@
-/**
- *Submitted for verification at polygonscan.com on 2025-09-01
-*/
-
 // SPDX-License-Identifier: MIT
-// File: https://github.com/OpenZeppelin/openzeppelin-contracts/blob/master/contracts/token/ERC20/IERC20.sol
+// Submitted for verification at polygonscan.com on 2025-09-01
 
-
-// OpenZeppelin Contracts (last updated v5.4.0) (token/ERC20/IERC20.sol)
-
-pragma solidity >=0.4.16;
+pragma solidity ^0.8.20;
 
 /**
  * @dev Interface of the ERC-20 standard as defined in the ERC.
@@ -85,14 +78,6 @@ interface IERC20 {
     function transferFrom(address from, address to, uint256 value) external returns (bool);
 }
 
-// File: https://github.com/OpenZeppelin/openzeppelin-contracts/blob/master/contracts/token/ERC20/extensions/IERC20Metadata.sol
-
-
-// OpenZeppelin Contracts (last updated v5.4.0) (token/ERC20/extensions/IERC20Metadata.sol)
-
-pragma solidity >=0.6.2;
-
-
 /**
  * @dev Interface for the optional metadata functions from the ERC-20 standard.
  */
@@ -112,13 +97,6 @@ interface IERC20Metadata is IERC20 {
      */
     function decimals() external view returns (uint8);
 }
-
-// File: https://github.com/OpenZeppelin/openzeppelin-contracts/blob/master/contracts/utils/Context.sol
-
-
-// OpenZeppelin Contracts (last updated v5.0.1) (utils/Context.sol)
-
-pragma solidity ^0.8.20;
 
 /**
  * @dev Provides information about the current execution context, including the
@@ -143,13 +121,6 @@ abstract contract Context {
         return 0;
     }
 }
-
-// File: https://github.com/OpenZeppelin/openzeppelin-contracts/blob/master/contracts/interfaces/draft-IERC6093.sol
-
-
-// OpenZeppelin Contracts (last updated v5.4.0) (interfaces/draft-IERC6093.sol)
-
-pragma solidity >=0.8.4;
 
 /**
  * @dev Standard ERC-20 Errors
@@ -308,17 +279,6 @@ interface IERC1155Errors {
      */
     error ERC1155InvalidArrayLength(uint256 idsLength, uint256 valuesLength);
 }
-
-// File: https://github.com/OpenZeppelin/openzeppelin-contracts/blob/master/contracts/token/ERC20/ERC20.sol
-
-
-// OpenZeppelin Contracts (last updated v5.4.0) (token/ERC20/ERC20.sol)
-
-pragma solidity ^0.8.20;
-
-
-
-
 
 /**
  * @dev Implementation of the {IERC20} interface.
@@ -576,7 +536,7 @@ abstract contract ERC20 is Context, IERC20, IERC20Metadata, IERC20Errors {
      *
      * ```solidity
      * function _approve(address owner, address spender, uint256 value, bool) internal virtual override {
-     *     super._approve(owner, spender, value, true);
+     * super._approve(owner, spender, value, true);
      * }
      * ```
      *
@@ -615,14 +575,6 @@ abstract contract ERC20 is Context, IERC20, IERC20Metadata, IERC20Errors {
         }
     }
 }
-
-// File: metahint/mtht.sol
-
-
-
-pragma solidity ^0.8.0;
-
-
 
 contract Metahint is ERC20 {
     constructor() ERC20("MetaHint", "MTHT") {
